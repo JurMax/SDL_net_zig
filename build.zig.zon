@@ -3,8 +3,8 @@
     .version = "3.2.0",
     .dependencies = .{
         .sdl_net = .{
-            .url = "git+https://github.com/libsdl-org/SDL_net#90f9d9c03fac543160100a114cd9be1b90e47fe6",
-            .hash = "N-V-__8AAGoQfABLcwoeF7h2HPNLDaQFZ6CQ8n7-YVreQfvV",
+            .url = "git+https://github.com/libsdl-org/SDL_net#e45fe2597ea1680ad859a191df419223f44eb8ea",
+            .hash = "N-V-__8AACkRfABoeL3kkxJQNc_KMi-Re8RxE_B7zmXMaZfT",
         },
         .sdl = .{
             .url = "git+https://github.com/castholm/SDL.git#90c9a9dcfa4fb086d5d0f671dfc71d9bf2650352",
